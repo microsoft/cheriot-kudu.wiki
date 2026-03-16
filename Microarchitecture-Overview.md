@@ -1,4 +1,4 @@
-# Kudu Microarchitecture
+# 01 - Kudu Microarchitecture
 
 ## Overview
 Kudu is a dual‑issue microarchitecture implementing **RV32 with CHERIoT capability extensions**.  
